@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Power Tool, Sumerpur - Quality Power Tools & Hand Tools</title>
+    <meta name="description" content="Trusted power tools shop in Sumerpur, Rajasthan. High-quality power tools, hand tools, and accessories for home, construction, and industrial use.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Shree Power Tool Logo" class="logo-img">
+                    <div class="logo-text">
+                        <h2>Shree Power Tool</h2>
+                        <span>Sumerpur</span>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="contact-buttons">
+                    <a href="tel:+919581100993" class="btn-call"><i class="fas fa-phone"></i> Call Now</a>
+                    <a href="https://wa.me/919581100993" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Shree Power Tool</h1>
+            <p>Your trusted partner for quality power tools, hand tools, and accessories in Sumerpur, Rajasthan</p>
+            <div class="hero-buttons">
+                <a href="products.html" class="btn-primary">View Products</a>
+                <a href="contact.html" class="btn-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for tools..." id="searchInput">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </section>
+
+    <!-- Product Slideshow -->
+    <section class="product-slideshow">
+        <div class="container">
+            <h2>Our Product Gallery</h2>
+            <div class="slideshow-container">
+                <div class="slide active">
+                    <img src="images/DongCheng 20V Cordless drill price=6500rs.png" alt="DongCheng 20V Cordless Drill">
+                    <div class="slide-caption">
+                        <h3>DongCheng 20V Cordless Drill</h3>
+                        <p>₹6,500</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/hitachi pdm-100 price=3000rs.png" alt="Hitachi PDM-100 Angle Grinder">
+                    <div class="slide-caption">
+                        <h3>Hitachi PDM-100 Angle Grinder</h3>
+                        <p>₹3,000</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/camron pro 4inch price=2850.png" alt="Camron Pro 4-inch Cutting Machine">
+                    <div class="slide-caption">
+                        <h3>Camron Pro 4-inch Cutting Machine</h3>
+                        <p>₹2,850</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/DongCheng 21V cordless hammer 2-26 price=9000rs.png" alt="DongCheng 21V Cordless Hammer">
+                    <div class="slide-caption">
+                        <h3>DongCheng 21V Cordless Hammer</h3>
+                        <p>₹9,000</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/Laser Tech 21V cordless drill price=3850rs.png" alt="Laser Tech 21V Cordless Drill">
+                    <div class="slide-caption">
+                        <h3>Laser Tech 21V Cordless Drill</h3>
+                        <p>₹3,850</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/DongCheng treamer price=1950rs.png" alt="DongCheng Trimmer">
+                    <div class="slide-caption">
+                        <h3>DongCheng Trimmer</h3>
+                        <p>₹1,950</p>
+                    </div>
+                </div>
+                
+                <!-- Navigation arrows -->
+                <button class="prev" onclick="changeSlide(-1)">❮</button>
+                <button class="next" onclick="changeSlide(1)">❯</button>
+                
+                <!-- Dots indicator -->
+                <div class="dots-container">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                    <span class="dot" onclick="currentSlide(5)"></span>
+                    <span class="dot" onclick="currentSlide(6)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/DongCheng 20V Cordless drill price=6500rs.png" alt="DongCheng 20V Cordless Drill">
+                    <h3>DongCheng 20V Cordless Drill</h3>
+                    <p>High-performance cordless drill - ₹6,500</p>
+                    <a href="products.html" class="btn-view">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/hitachi pdm-100 price=3000rs.png" alt="Hitachi PDM-100 Angle Grinder">
+                    <h3>Hitachi PDM-100 Angle Grinder</h3>
+                    <p>Premium quality angle grinder - ₹3,000</p>
+                    <a href="products.html" class="btn-view">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/camron pro 4inch price=2850.png" alt="Camron Pro 4-inch Cutting Machine">
+                    <h3>Camron Pro 4-inch Cutting Machine</h3>
+                    <p>Professional cutting machine - ₹2,850</p>
+                    <a href="products.html" class="btn-view">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Shree Power Tool?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-award"></i>
+                    <h3>Quality Products</h3>
+                    <p>Only genuine, high-quality tools from trusted brands</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-users"></i>
+                    <h3>Expert Service</h3>
+                    <p>Professional advice and support from our experienced team</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Repair Services</h3>
+                    <p>Complete repair and maintenance services for all tools</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Quick Service</h3>
+                    <p>Fast and reliable service for all your tool requirements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>"Excellent quality tools and great service. Highly recommended for all construction needs."</p>
+                    <div class="customer">
+                        <strong>Rajesh Kumar</strong>
+                        <span>Construction Contractor</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Best power tools shop in Sumerpur. Fair prices and genuine products."</p>
+                    <div class="customer">
+                        <strong>Amit Sharma</strong>
+                        <span>Home Owner</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Professional service and wide range of tools. My go-to shop for all tool requirements."</p>
+                    <div class="customer">
+                        <strong>Suresh Patel</strong>
+                        <span>Industrial Worker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-tools"></i> Shree Power Tool</h3>
+                    <p>Your trusted partner for quality power tools and hand tools in Sumerpur, Rajasthan.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/shree_powertools_sumerpur" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/919581100993"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Sumerpur, Rajasthan</p>
+                        <p><i class="fas fa-phone"></i> +91 95811 00993</p>
+                        <p><i class="fas fa-envelope"></i> shreepower865@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shree Power Tool, Sumerpur. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

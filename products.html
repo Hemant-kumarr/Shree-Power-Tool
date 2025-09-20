@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Shree Power Tool, Sumerpur</title>
+    <meta name="description" content="Browse our extensive range of power tools, hand tools, and accessories. Quality tools for home, construction, and industrial use.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-tools"></i> Shree Power Tool</h2>
+                    <span>Sumerpur</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="contact-buttons">
+                    <a href="tel:+919581100993" class="btn-call"><i class="fas fa-phone"></i> Call Now</a>
+                    <a href="https://wa.me/919581100993" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Quality tools for every need - from home DIY to industrial applications</p>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="product-categories">
+        <div class="container">
+            <h2>Product Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="power-tools" onclick="showPowerTools()">
+                    <div class="category-icon">
+                        <i class="fas fa-drill"></i>
+                    </div>
+                    <h3>Power Tools</h3>
+                    <p>High-performance electric and cordless power tools for professional and home use</p>
+                    <ul>
+                        <li>Drills & Drivers</li>
+                        <li>Angle Grinders</li>
+                        <li>Circular Saws</li>
+                        <li>Sanders & Polishers</li>
+                    </ul>
+                    <button class="btn-view-category">View All Power Tools</button>
+                </div>
+                <div class="category-card" data-category="hand-tools">
+                    <div class="category-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Hand Tools</h3>
+                    <p>Essential manual tools for precision work and everyday tasks</p>
+                    <ul>
+                        <li>Hammers & Mallets</li>
+                        <li>Screwdrivers</li>
+                        <li>Pliers & Cutters</li>
+                        <li>Measuring Tools</li>
+                    </ul>
+                </div>
+                <div class="category-card" data-category="accessories">
+                    <div class="category-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Accessories</h3>
+                    <p>Complete range of tool accessories and consumables</p>
+                    <ul>
+                        <li>Drill Bits & Blades</li>
+                        <li>Safety Equipment</li>
+                        <li>Tool Storage</li>
+                        <li>Maintenance Items</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Power Tools Section -->
+    <section class="power-tools-section" id="power-tools" style="display: none;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Power Tools Collection</h2>
+                <p>Professional grade power tools with competitive prices and discounts</p>
+                <button onclick="hidePowerTools()" class="btn-back"><i class="fas fa-arrow-left"></i> Back to Categories</button>
+            </div>
+            
+            <div class="power-tools-grid">
+                <!-- Drills Section -->
+                <div class="tool-category">
+                    <h3><i class="fas fa-drill"></i> Drills & Drivers</h3>
+                    <div class="tools-row">
+                        <div class="tool-item">
+                            <img src="images/DongCheng 02-13 13mm price=2100rs.png" alt="DongCheng 02-13 13mm Drill">
+                            <div class="tool-info">
+                                <h4>DongCheng 02-13 13mm Drill</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹2,100</span>
+                                </div>
+                                <ul class="features">
+                                    <li>13mm Chuck Capacity</li>
+                                    <li>High Performance Motor</li>
+                                    <li>Durable Construction</li>
+                                </ul>
+                                <button onclick="orderTool('DongCheng 02-13 13mm Drill', '₹2,100', '₹2,100')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/DongCheng 6mm drill price=1300rs.png" alt="DongCheng 6mm Drill">
+                            <div class="tool-info">
+                                <h4>DongCheng 6mm Drill</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹1,300</span>
+                                </div>
+                                <ul class="features">
+                                    <li>6mm Chuck Capacity</li>
+                                    <li>Compact Design</li>
+                                    <li>Reliable Performance</li>
+                                </ul>
+                                <button onclick="orderTool('DongCheng 6mm Drill', '₹1,300', '₹1,300')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/ideal 10mm drill price=1200rs.png" alt="Ideal 10mm Drill">
+                            <div class="tool-info">
+                                <h4>Ideal 10mm Drill</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹1,200</span>
+                                </div>
+                                <ul class="features">
+                                    <li>10mm Chuck Capacity</li>
+                                    <li>Budget Friendly</li>
+                                    <li>Easy Operation</li>
+                                </ul>
+                                <button onclick="orderTool('Ideal 10mm Drill', '₹1,200', '₹1,200')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/ideal 950rf 13mm price=1700rs.png" alt="Ideal 950RF 13mm Drill">
+                            <div class="tool-info">
+                                <h4>Ideal 950RF 13mm Drill</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹1,700</span>
+                                </div>
+                                <ul class="features">
+                                    <li>13mm Chuck Capacity</li>
+                                    <li>950W Motor</li>
+                                    <li>Professional Grade</li>
+                                </ul>
+                                <button onclick="orderTool('Ideal 950RF 13mm Drill', '₹1,700', '₹1,700')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/ideal screw drill price=1600rs.png" alt="Ideal Screw Drill">
+                            <div class="tool-info">
+                                <h4>Ideal Screw Drill</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹1,600</span>
+                                </div>
+                                <ul class="features">
+                                    <li>Screw Drilling Function</li>
+                                    <li>Versatile Tool</li>
+                                    <li>Ergonomic Design</li>
+                                </ul>
+                                <button onclick="orderTool('Ideal Screw Drill', '₹1,600', '₹1,600')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Angle Grinders Section -->
+                <div class="tool-category">
+                    <h3><i class="fas fa-cog"></i> Angle Grinders</h3>
+                    <div class="tools-row">
+                        <div class="tool-item">
+                            <img src="images/Arch price=900rs.png" alt="Arch Angle Grinder">
+                            <div class="tool-info">
+                                <h4>Arch Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹900</span>
+                                </div>
+                                <ul class="features">
+                                    <li>Compact Design</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Budget Friendly</li>
+                                </ul>
+                                <button onclick="orderTool('Arch Angle Grinder', '₹900', '₹900')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/dca 5in angle grinder price=3200rs.png" alt="DCA 5-inch Angle Grinder">
+                            <div class="tool-info">
+                                <h4>DCA 5-inch Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹3,200</span>
+                                </div>
+                                <ul class="features">
+                                    <li>High Performance Motor</li>
+                                    <li>5-inch Disc</li>
+                                    <li>Professional Grade</li>
+                                </ul>
+                                <button onclick="orderTool('DCA 5-inch Angle Grinder', '₹3,200', '₹3,200')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/DongCheng 4-100 price=1600rs.png" alt="DongCheng 4-100 Angle Grinder">
+                            <div class="tool-info">
+                                <h4>DongCheng 4-100 Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹1,600</span>
+                                </div>
+                                <ul class="features">
+                                    <li>Reliable Motor</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Durable Construction</li>
+                                </ul>
+                                <button onclick="orderTool('DongCheng 4-100 Angle Grinder', '₹1,600', '₹1,600')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/DongCheng 8-100 price 2000rs.png" alt="DongCheng 8-100 Angle Grinder">
+                            <div class="tool-info">
+                                <h4>DongCheng 8-100 Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹2,000</span>
+                                </div>
+                                <ul class="features">
+                                    <li>Powerful Motor</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Enhanced Performance</li>
+                                </ul>
+                                <button onclick="orderTool('DongCheng 8-100 Angle Grinder', '₹2,000', '₹2,000')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/Fortee price=2300rs.png" alt="Fortee Angle Grinder">
+                            <div class="tool-info">
+                                <h4>Fortee Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹2,300</span>
+                                </div>
+                                <ul class="features">
+                                    <li>High Quality Motor</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Ergonomic Design</li>
+                                </ul>
+                                <button onclick="orderTool('Fortee Angle Grinder', '₹2,300', '₹2,300')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/hitachi pdm-100 price=3000rs.png" alt="Hitachi PDM-100 Angle Grinder">
+                            <div class="tool-info">
+                                <h4>Hitachi PDM-100 Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹3,000</span>
+                                </div>
+                                <ul class="features">
+                                    <li>Premium Quality</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Japanese Technology</li>
+                                </ul>
+                                <button onclick="orderTool('Hitachi PDM-100 Angle Grinder', '₹3,000', '₹3,000')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/laser tech 900w price=2200rs.png" alt="Laser Tech 900W Angle Grinder">
+                            <div class="tool-info">
+                                <h4>Laser Tech 900W Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹2,200</span>
+                                </div>
+                                <ul class="features">
+                                    <li>900W Motor</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Advanced Technology</li>
+                                </ul>
+                                <button onclick="orderTool('Laser Tech 900W Angle Grinder', '₹2,200', '₹2,200')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/Powerbilt 1100w price=2400rs.png" alt="Powerbilt 1100W Angle Grinder">
+                            <div class="tool-info">
+                                <h4>Powerbilt 1100W Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹2,400</span>
+                                </div>
+                                <ul class="features">
+                                    <li>1100W Motor</li>
+                                    <li>4-inch Disc</li>
+                                    <li>High Performance</li>
+                                </ul>
+                                <button onclick="orderTool('Powerbilt 1100W Angle Grinder', '₹2,400', '₹2,400')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="images/xtrapower angle grinder price=2200rs.png" alt="XtraPower Angle Grinder">
+                            <div class="tool-info">
+                                <h4>XtraPower Angle Grinder</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹2,200</span>
+                                </div>
+                                <ul class="features">
+                                    <li>High Performance Motor</li>
+                                    <li>4-inch Disc</li>
+                                    <li>Professional Grade</li>
+                                </ul>
+                                <button onclick="orderTool('XtraPower Angle Grinder', '₹2,200', '₹2,200')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cutting Machines Section -->
+                <div class="tool-category">
+                    <h3><i class="fas fa-cut"></i> Cutting Machines</h3>
+                    
+                    <!-- 4-inch Cutting Machines -->
+                    <div class="cordless-subsection">
+                        <h4><i class="fas fa-cut"></i> 4-inch Cutting Machines</h4>
+                        <div class="tools-row">
+                            <div class="tool-item">
+                                <img src="images/camron pro 4inch price=2850.png" alt="Camron Pro 4-inch Cutting Machine">
+                                <div class="tool-info">
+                                    <h4>Camron Pro 4-inch Cutting Machine</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,850</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>High Performance Motor</li>
+                                        <li>4-inch Cutting Disc</li>
+                                        <li>Durable Construction</li>
+                                    </ul>
+                                    <button onclick="orderTool('Camron Pro 4-inch Cutting Machine', '₹2,850', '₹2,850')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/DongCheng 4inch price=2850rs.png" alt="DongCheng 4-inch Cutting Machine">
+                                <div class="tool-info">
+                                    <h4>DongCheng 4-inch Cutting Machine</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,850</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>Powerful Motor</li>
+                                        <li>4-inch Cutting Capacity</li>
+                                        <li>Professional Grade</li>
+                                    </ul>
+                                    <button onclick="orderTool('DongCheng 4-inch Cutting Machine', '₹2,850', '₹2,850')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/Hid pro cm4 sa price=1750rs.png" alt="Hid Pro CM4 SA 4-inch">
+                                <div class="tool-info">
+                                    <h4>Hid Pro CM4 SA 4-inch</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹1,750</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>Compact Design</li>
+                                        <li>4-inch Cutting Disc</li>
+                                        <li>Easy Operation</li>
+                                    </ul>
+                                    <button onclick="orderTool('Hid Pro CM4 SA 4-inch', '₹1,750', '₹1,750')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/ideal cm4 sa 4inch price=2500rs.png" alt="Ideal CM4 SA 4-inch">
+                                <div class="tool-info">
+                                    <h4>Ideal CM4 SA 4-inch</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,500</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>Reliable Performance</li>
+                                        <li>4-inch Cutting Disc</li>
+                                        <li>Sturdy Build</li>
+                                    </ul>
+                                    <button onclick="orderTool('Ideal CM4 SA 4-inch', '₹2,500', '₹2,500')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/Solid cm4 sa price=1800rs.png" alt="Solid CM4 SA">
+                                <div class="tool-info">
+                                    <h4>Solid CM4 SA 4-inch</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹1,800</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>Solid Construction</li>
+                                        <li>4-inch Cutting Disc</li>
+                                        <li>Value for Money</li>
+                                    </ul>
+                                    <button onclick="orderTool('Solid CM4 SA 4-inch', '₹1,800', '₹1,800')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/Alko Plus Cutter Machine 4inch Price = 3100.jpeg" alt="Alko Plus 4-inch Cutter Machine">
+                                <div class="tool-info">
+                                    <h4>Alko Plus 4-inch Cutter Machine</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹3,100</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>High Performance Motor</li>
+                                        <li>4-inch Cutting Disc</li>
+                                        <li>Professional Grade</li>
+                                    </ul>
+                                    <button onclick="orderTool('Alko Plus 4-inch Cutter Machine', '₹3,100', '₹3,100')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/Watson Pro Cutter Machine 4inche Price= 2700.jpeg" alt="Watson Pro 4-inch Cutter Machine">
+                                <div class="tool-info">
+                                    <h4>Watson Pro 4-inch Cutter Machine</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,700</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>Professional Motor</li>
+                                        <li>4-inch Cutting Disc</li>
+                                        <li>Durable Design</li>
+                                    </ul>
+                                    <button onclick="orderTool('Watson Pro 4-inch Cutter Machine', '₹2,700', '₹2,700')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 5-inch Cutting Machines -->
+                    <div class="cordless-subsection">
+                        <h4><i class="fas fa-cut"></i> 5-inch Cutting Machines</h4>
+                        <div class="tools-row">
+                            <div class="tool-item">
+                                <img src="images/camron pro 5inch price=2950rs.png" alt="Camron Pro 5-inch Cutting Machine">
+                                <div class="tool-info">
+                                    <h4>Camron Pro 5-inch Cutting Machine</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,950</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>High Performance Motor</li>
+                                        <li>5-inch Cutting Disc</li>
+                                        <li>Heavy Duty Construction</li>
+                                    </ul>
+                                    <button onclick="orderTool('Camron Pro 5-inch Cutting Machine', '₹2,950', '₹2,950')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/DongCheng 5inch price=3000rs.png" alt="DongCheng 5-inch Cutting Machine">
+                                <div class="tool-info">
+                                    <h4>DongCheng 5-inch Cutting Machine</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹3,000</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>Powerful Motor</li>
+                                        <li>5-inch Cutting Capacity</li>
+                                        <li>Professional Grade</li>
+                                    </ul>
+                                    <button onclick="orderTool('DongCheng 5-inch Cutting Machine', '₹3,000', '₹3,000')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cordless Tools Section -->
+                <div class="tool-category">
+                    <h3><i class="fas fa-battery-full"></i> Cordless Tools</h3>
+                    
+                    <!-- Cordless Drills -->
+                    <div class="cordless-subsection">
+                        <h4><i class="fas fa-drill"></i> Cordless Drills</h4>
+                        <div class="tools-row">
+                            <div class="tool-item">
+                                <img src="images/DongCheng 12V Cordless drill price=2400.png" alt="DongCheng 12V Cordless Drill">
+                                <div class="tool-info">
+                                    <h4>DongCheng 12V Cordless Drill</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,400</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>12V Li-ion Battery</li>
+                                        <li>Compact Design</li>
+                                        <li>Variable Speed Control</li>
+                                    </ul>
+                                    <button onclick="orderTool('DongCheng 12V Cordless Drill', '₹2,400', '₹2,400')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/DongCheng 20V Cordless drill price=6500rs.png" alt="DongCheng 20V Cordless Drill">
+                                <div class="tool-info">
+                                    <h4>DongCheng 20V Cordless Drill</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹6,500</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>20V Li-ion Battery</li>
+                                        <li>High Torque Motor</li>
+                                        <li>LED Work Light</li>
+                                    </ul>
+                                    <button onclick="orderTool('DongCheng 20V Cordless Drill', '₹6,500', '₹6,500')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/Laser Tech 21V cordless drill price=3850rs.png" alt="Laser Tech 21V Cordless Drill">
+                                <div class="tool-info">
+                                    <h4>Laser Tech 21V Cordless Drill</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹3,850</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>21V Li-ion Battery</li>
+                                        <li>Laser Guide Technology</li>
+                                        <li>Professional Grade</li>
+                                    </ul>
+                                    <button onclick="orderTool('Laser Tech 21V Cordless Drill', '₹3,850', '₹3,850')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/XtraPower 12V cordless Drill price=2850rs.png" alt="XtraPower 12V Cordless Drill">
+                                <div class="tool-info">
+                                    <h4>XtraPower 12V Cordless Drill</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹2,850</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>12V Li-ion Battery</li>
+                                        <li>Lightweight Design</li>
+                                        <li>Quick Chuck System</li>
+                                    </ul>
+                                    <button onclick="orderTool('XtraPower 12V Cordless Drill', '₹2,850', '₹2,850')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/XtraPower 20V Cordless drill price=4000rs.png" alt="XtraPower 20V Cordless Drill">
+                                <div class="tool-info">
+                                    <h4>XtraPower 20V Cordless Drill</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹4,000</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>20V Li-ion Battery</li>
+                                        <li>High Performance Motor</li>
+                                        <li>Durable Construction</li>
+                                    </ul>
+                                    <button onclick="orderTool('XtraPower 20V Cordless Drill', '₹4,000', '₹4,000')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Cordless Hammer -->
+                    <div class="cordless-subsection">
+                        <h4><i class="fas fa-hammer"></i> Cordless Hammer Drills</h4>
+                        <div class="tools-row">
+                            <div class="tool-item">
+                                <img src="images/DongCheng 21V cordless hammer 2-26 price=9000rs.png" alt="DongCheng 21V Cordless Hammer">
+                                <div class="tool-info">
+                                    <h4>DongCheng 21V Cordless Hammer 2-26</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹9,000</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>21V Li-ion Battery</li>
+                                        <li>Hammer & Drill Mode</li>
+                                        <li>26mm Chuck Capacity</li>
+                                    </ul>
+                                    <button onclick="orderTool('DongCheng 21V Cordless Hammer 2-26', '₹9,000', '₹9,000')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Cordless Grinder -->
+                    <div class="cordless-subsection">
+                        <h4><i class="fas fa-cog"></i> Cordless Angle Grinders</h4>
+                        <div class="tools-row">
+                            <div class="tool-item">
+                                <img src="images/DongCheng Cordless Angle Grinder price=6000rs.png" alt="DongCheng Cordless Angle Grinder">
+                                <div class="tool-info">
+                                    <h4>DongCheng Cordless Angle Grinder</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹6,000</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>20V Li-ion Battery</li>
+                                        <li>125mm Disc Size</li>
+                                        <li>Brushless Motor</li>
+                                    </ul>
+                                    <button onclick="orderTool('DongCheng Cordless Angle Grinder', '₹6,000', '₹6,000')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-item">
+                                <img src="images/XtraPower Cordless Angle Grinder price=6200rs.png" alt="XtraPower Cordless Angle Grinder">
+                                <div class="tool-info">
+                                    <h4>XtraPower Cordless Angle Grinder</h4>
+                                    <div class="price-info">
+                                        <span class="sale-price">₹6,200</span>
+                                    </div>
+                                    <ul class="features">
+                                        <li>20V Li-ion Battery</li>
+                                        <li>115mm Disc Size</li>
+                                        <li>High Performance Motor</li>
+                                    </ul>
+                                    <button onclick="orderTool('XtraPower Cordless Angle Grinder', '₹6,200', '₹6,200')" class="btn-order">
+                                        <i class="fab fa-whatsapp"></i> Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trimmer Machines Section -->
+                <div class="tool-category">
+                    <h3><i class="fas fa-cut"></i> Trimmer Machines</h3>
+                    <div class="tools-row">
+                        <div class="tool-item">
+                            <img src="images/DongCheng treamer price=1950rs.png" alt="DongCheng Trimmer">
+                            <div class="tool-info">
+                                <h4>DongCheng Trimmer</h4>
+                                <div class="price-info">
+                                    <span class="sale-price">₹1,950</span>
+                                </div>
+                                <ul class="features">
+                                    <li>High Speed Motor</li>
+                                    <li>Precision Cutting</li>
+                                    <li>Professional Grade</li>
+                                </ul>
+                                <button onclick="orderTool('DongCheng Trimmer', '₹1,950', '₹1,950')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sanders & Polishers Section -->
+                <div class="tool-category">
+                    <h3><i class="fas fa-circle"></i> Sanders & Polishers</h3>
+                    <div class="tools-row">
+                        <div class="tool-item">
+                            <img src="https://via.placeholder.com/250x200/2563eb/ffffff?text=Orbital+Sander" alt="Orbital Sander">
+                            <div class="tool-info">
+                                <h4>Bosch GSS 160 Orbital Sander</h4>
+                                <div class="price-info">
+                                    <span class="original-price">₹4,200</span>
+                                    <span class="sale-price">₹3,600</span>
+                                    <span class="discount">14% OFF</span>
+                                </div>
+                                <ul class="features">
+                                    <li>180W Motor</li>
+                                    <li>Dust Collection</li>
+                                    <li>Ergonomic Design</li>
+                                </ul>
+                                <button onclick="orderTool('Bosch GSS 160 Orbital Sander', '₹3,600', '₹4,200')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tool-item">
+                            <img src="https://via.placeholder.com/250x200/ea580c/ffffff?text=Car+Polisher" alt="Car Polisher">
+                            <div class="tool-info">
+                                <h4>Black & Decker KP600 Polisher</h4>
+                                <div class="price-info">
+                                    <span class="original-price">₹5,800</span>
+                                    <span class="sale-price">₹4,900</span>
+                                    <span class="discount">15% OFF</span>
+                                </div>
+                                <ul class="features">
+                                    <li>600W Motor</li>
+                                    <li>Variable Speed</li>
+                                    <li>Car Polishing</li>
+                                </ul>
+                                <button onclick="orderTool('Black & Decker KP600 Polisher', '₹4,900', '₹5,800')" class="btn-order">
+                                    <i class="fab fa-whatsapp"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products-page">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="products-showcase">
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/300x250/2563eb/ffffff?text=Bosch+Drill" alt="Bosch Power Drill">
+                    <div class="product-info">
+                        <h4>Bosch GSB 550 Power Drill</h4>
+                        <p>Professional grade 13mm drill with variable speed control. Perfect for drilling in wood, metal, and masonry.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> 550W Motor</span>
+                            <span><i class="fas fa-check"></i> Variable Speed</span>
+                            <span><i class="fas fa-check"></i> 2-Year Warranty</span>
+                        </div>
+                        <div class="product-actions">
+                            <button onclick="sendWhatsAppMessage('I am interested in Bosch GSB 550 Power Drill. Please provide price and availability.')" class="btn-inquiry">
+                                <i class="fab fa-whatsapp"></i> Inquire Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/300x250/ea580c/ffffff?text=Angle+Grinder" alt="Angle Grinder">
+                    <div class="product-info">
+                        <h4>Makita 9558HN Angle Grinder</h4>
+                        <p>Compact and lightweight 840W angle grinder with side handle for comfortable operation and better control.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> 840W Motor</span>
+                            <span><i class="fas fa-check"></i> 125mm Disc</span>
+                            <span><i class="fas fa-check"></i> Safety Lock</span>
+                        </div>
+                        <div class="product-actions">
+                            <button onclick="sendWhatsAppMessage('I am interested in Makita 9558HN Angle Grinder. Please provide price and availability.')" class="btn-inquiry">
+                                <i class="fab fa-whatsapp"></i> Inquire Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/300x250/2563eb/ffffff?text=Tool+Kit" alt="Hand Tool Kit">
+                    <div class="product-info">
+                        <h4>Stanley 94-248 Hand Tool Kit</h4>
+                        <p>Comprehensive 65-piece hand tool set with essential tools for home and professional use.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> 65 Pieces</span>
+                            <span><i class="fas fa-check"></i> Durable Case</span>
+                            <span><i class="fas fa-check"></i> Lifetime Warranty</span>
+                        </div>
+                        <div class="product-actions">
+                            <button onclick="sendWhatsAppMessage('I am interested in Stanley 94-248 Hand Tool Kit. Please provide price and availability.')" class="btn-inquiry">
+                                <i class="fab fa-whatsapp"></i> Inquire Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/300x250/ea580c/ffffff?text=Circular+Saw" alt="Circular Saw">
+                    <div class="product-info">
+                        <h4>Black & Decker CS1250 Circular Saw</h4>
+                        <p>Powerful 1250W circular saw with 185mm blade for precise cutting in wood and other materials.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> 1250W Motor</span>
+                            <span><i class="fas fa-check"></i> 185mm Blade</span>
+                            <span><i class="fas fa-check"></i> Depth Adjustment</span>
+                        </div>
+                        <div class="product-actions">
+                            <button onclick="sendWhatsAppMessage('I am interested in Black & Decker CS1250 Circular Saw. Please provide price and availability.')" class="btn-inquiry">
+                                <i class="fab fa-whatsapp"></i> Inquire Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands We Stock -->
+    <section class="brands-section">
+        <div class="container">
+            <h2>Trusted Brands We Stock</h2>
+            <div class="brands-grid">
+                <div class="brand-item">Bosch</div>
+                <div class="brand-item">Makita</div>
+                <div class="brand-item">Stanley</div>
+                <div class="brand-item">Black & Decker</div>
+                <div class="brand-item">Dewalt</div>
+                <div class="brand-item">Hitachi</div>
+                <div class="brand-item">Ingco</div>
+                <div class="brand-item">KPT</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Help Choosing the Right Tool?</h2>
+                <p>Our expert team is here to help you find the perfect tools for your specific needs. Contact us for personalized recommendations and competitive pricing.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary">Visit Our Store</a>
+                    <button onclick="sendWhatsAppMessage('I need help choosing the right tools for my project. Please assist me.')" class="btn-secondary">
+                        <i class="fab fa-whatsapp"></i> Chat with Expert
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-tools"></i> Shree Power Tool</h3>
+                    <p>Your trusted partner for quality power tools and hand tools in Sumerpur, Rajasthan.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/shree_powertools_sumerpur" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/919581100993"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Sumerpur, Rajasthan</p>
+                        <p><i class="fas fa-phone"></i> +91 95811 00993</p>
+                        <p><i class="fas fa-envelope"></i> shreepower865@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shree Power Tool, Sumerpur. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
